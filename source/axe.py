@@ -7,7 +7,7 @@ import bpy, math
 NAME = 'Bearded axe'; BIG = dict(Eye_length=.046, Eye_width=.019, Eye_point=.3)
 # type: (ready-made head, its settings, ready-made handle, its settings). The settings repeat the ready-made ones, and build.py stops if they differ
 TYPES = {
-    'Bearded axe': ('Bearded axe 180', dict(Seed=2, Length=.18, Edge_width=.13, Body_height=.06, Beard=.95, Flare=2.6, Edge_curve=.012, Poll_length=.018, **BIG), 'Bearded axe handle 700', dict(Seed=8, Length=.7, Eye_depth=.06, **BIG)),
+    'Bearded axe': ('Bearded axe 180', dict(Seed=2, Length=.18, Edge_width=.13, Body_height=.06, Beard=.95, Flare=2.6, Edge_curve=.012, Poll_length=.018, Corner_radius=.0045, Corner_bevel=0., Back_rounding=.003, Blade_corners=.004, Crown=.5, **BIG), 'Bearded axe handle 700', dict(Seed=8, Length=.7, Eye_depth=.06, **BIG)),
 }
 
 
